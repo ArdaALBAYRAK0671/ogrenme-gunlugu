@@ -4,4 +4,4 @@ Bu depo, bilgisayar mühendisliği derslerimde ve kendi çalışmalarımda yeni 
 ## Notlar
 
 | Tarih | Konu | Not dosyası |
-|19.12.2026|...|...|
+|---|---|---|
